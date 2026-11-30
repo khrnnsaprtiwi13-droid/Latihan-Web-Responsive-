@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Latihan Web</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+
+    <style>
+* {
+    * {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Buat HP */
+@media only screen and (max-width: 576px) {
+  .container {
+    flex-direction: column;
+  }
+}
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+        body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12pt;
+    color: saddlebrown;
+    background-color: floralwhite;
+    max-width: 1200px;
+    width: 95%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    grid-template-areas:
+        "kepala kepala"
+        "menu menu"
+        "samping tengah"
+        "kaki kaki";
+    gap: 15px;
+}
+.kepala {
+    grid-area: kepala;
+    background-color: saddlebrown;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.kepala h1 {
+    font-size: 50px;
+}
+
+/* MENU */
+.menu {
+    grid-area: menu;
+    background-color: peru;
+    border-radius: 8px;
+}
+.menu ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+.menu a:hover {
+  background-color: white;
+  color: peru;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.samping {
+    grid-area: samping;
+    background-color: antiquewhite;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.samping h3 {
+    color: saddlebrown;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.samping .profil {
+    display: block;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 15px auto;
+    border: 4px solid burlywood;
+}
+
+.samping p {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 14px;
+}.tengah {
+    grid-area: tengah;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 350px;
+    box-shadow: 0 3px 10px tan;
+}
+
+.tengah h3 {
+    color: sienna;
+    border-bottom: 2px solid burlywood;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+.kaki {
+    grid-area: kaki;
+    background-color: saddlebrown;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+}
+@media screen and (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "kepala"
+            "menu"
+            "samping"
+            "tengah"
+            "kaki";
+    }
+
+    .menu ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .samping .profil {
+        width: 120px;
+        height: 120px;
+    }
+}
+    </style>
+    <body>
+        <div class="kepala">
+            <h1>Header</h1>
+        </div>
+
+        <div class="menu">
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Profil</a></li>
+                <li><a href="#">Artikel</a></li>
+                <li><a href="#">Porto</a></li>
+                <li><a href="#">Kontak</a></li>
+            </ul>
+        </div>
+
+        <div class="samping">
+            <h3>Tentang Penulis</h3>
+            <img src="profil.jpg" class="profil">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque nisi in eaque culpa ratione? Magni repellat fugiat fugit nulla doloribus dolorum ab deserunt quo exercitationem aperiam ad neque, sint quia</p>
+        </div>
+
+        <div class="tengah">
+            <h3>Konten</h3>
+        </div>
+
+        <div class="kaki">
+            <h3>Footer</h3>
+        </div>
+    </body>
+</html>
